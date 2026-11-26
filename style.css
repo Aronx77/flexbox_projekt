@@ -1,0 +1,27 @@
+body{
+    background-color: cadetblue;
+}
+
+ nav ul{
+    display: flex;
+    list-style: none;
+    
+}
+li{
+    
+    margin: 20px;
+    background-color: chocolate;
+    padding: 20px;
+    flex-direction: column;
+    justify-content: space-around;
+}
+section{
+    display: flex;
+    background-color: azure;
+
+}
+section div{
+    padding: 20px;
+    background-color: blueviolet;
+    justify-content: space-between;
+}
